@@ -1,0 +1,15 @@
+{"question": "What was Apple's total net sales for the fiscal year 2025?", "expected_chunk_ids": ["aapl_2025_p52_c0", "aapl_2025_p52_c1"]}
+{"question": "What was Apple's total net sales by category for 2025 fiscal year for iphone?", "expected_chunk_ids": ["aapl_2025_p27_c0", "aapl_2025_p27_c1"]}
+{"question": "What was Apple's total net net income for 2025 fiscal year?", "expected_chunk_ids": ["aapl_2025_p33_c2", "aapl_2025_p34_c0"]}
+{"question": "What was Amazon's net sales for the fiscal year 2025?", "expected_chunk_ids": ["amzn_2025_p25_c5", "amzn_2025_p30_c2"]}
+{"question": "What was Amazon's total operating expenses for fiscal year 2025?", "expected_chunk_ids": ["amzn_2025_p30_c2", "amzn_2025_p30_c2"]}
+{"question": "What was Amazon's free cash flow for the fiscal year 2025?", "expected_chunk_ids": ["amzn_2025_p29_c9"]}
+{"question": "What was Microsoft's net sales for the fiscal year 2025?", "expected_chunk_ids": ["msft_2025_p39_c2"]}
+{"question": "What was Microsoft's total operating expenses for fiscal year 2025?", "expected_chunk_ids": ["msft_2025_p40_c1"]}
+{"question": "What was Microsoft's research and development expenses for the fiscal year 2025?", "expected_chunk_ids": ["msft_2025_p41_c6"]}
+{"question": "What was Nvidia's net sales for the fiscal year 2025?", "expected_chunk_ids": ["nvda_2025_p38_c6"]}
+{"question": "What was Nvidia's total operating expenses for fiscal year 2025?", "expected_chunk_ids": ["nvda_2025_p38_c6"]}
+{"question": "What was Nvidia's revenue for Compute & Networking for the fiscal year 2025?", "expected_chunk_ids": ["nvda_2025_p41_c2"]}
+{"question": "What was Tesla's total revenue for the fiscal year 2025?", "expected_chunk_ids": ["tsla_2025_p41_c5"]}
+{"question": "What was Tesla's total cost of revenues for fiscal year 2025?", "expected_chunk_ids": ["tsla_2025_p42_c3"]}
+{"question": "What was Tesla's Research and development expenses for the fiscal year 2025?", "expected_chunk_ids": ["tsla_2025_p43_c9"]}

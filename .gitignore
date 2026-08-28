@@ -1,0 +1,22 @@
+# Virtual Environment
+ex00/
+venv/
+env/
+ENV/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment variables / Secrets
+.env
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Hidden configuration file automatically created by macOS Finder
+.DS_Store
+
+# Pytest cache
+.pytest_cache/
+tests/.pytest_cache/
